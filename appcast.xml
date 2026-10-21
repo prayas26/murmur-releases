@@ -6,9 +6,15 @@
     <description>Push-to-talk dictation for macOS.</description>
     <language>en</language>
     <item>
-      <title>Murmurly 2.4.0</title>
-      <link>https://github.com/prayas26/murmur-releases/releases/tag/v2.4.0</link>
+      <title>Murmurly 2.4.1</title>
+      <link>https://github.com/prayas26/murmur-releases/releases/tag/v2.4.1</link>
       <description><![CDATA[
+<h3>Fixed</h3>
+<ul>
+<li>Saying a sentence over after a stumble no longer types it twice. When you</li>
+<p>  pause, stumble and start the same sentence again, only the second try is kept.</p>
+</ul>
+<p>## 2.4.0</p>
 <h3>A new look</h3>
 <p>The window is a Mac window now: a sidebar down the left with Transcripts, Words and Settings, and the page beside it. Transcripts are larger and easier to read, each one shows the icon of the app it went to, and Copy, Polish and Delete appear when you point at it. A strip at the top shows today's words, your streak and the time you've saved, and opens Insights.</p>
 <p>The bottom of the sidebar says how Murmurly is set up — your shortcut, which microphone it will use, where cleanup runs — and anything that needs you, like permission to type at your cursor or an update that's ready. Those used to be banners across the top of the page.</p>
@@ -35,12 +41,12 @@
 <li>The update status can no longer get stuck on "Checking…".</li>
 </ul>
       ]]></description>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Wed, 14 Oct 2026 09:32:25 +0000</pubDate>
-      <enclosure url="https://github.com/prayas26/murmur-releases/releases/download/v2.4.0/Murmurly.dmg"
-                 length="9938119"
+      <pubDate>Wed, 21 Oct 2026 07:56:33 +0000</pubDate>
+      <enclosure url="https://github.com/prayas26/murmur-releases/releases/download/v2.4.1/Murmurly.dmg"
+                 length="9937694"
                  type="application/octet-stream" />
     </item>
   </channel>
