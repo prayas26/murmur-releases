@@ -6,9 +6,17 @@
     <description>Push-to-talk dictation for macOS.</description>
     <language>en</language>
     <item>
-      <title>Murmurly 2.5.0</title>
-      <link>https://github.com/prayas26/murmur-releases/releases/tag/v2.5.0</link>
+      <title>Murmurly 2.5.1</title>
+      <link>https://github.com/prayas26/murmur-releases/releases/tag/v2.5.1</link>
       <description><![CDATA[
+<h3>Fixed</h3>
+<ul>
+<li>After you pay for Pro, Murmurly now says so: a notification confirms Pro is</li>
+<p>  active and until when, and Murmurly comes back to the front. The browser   shows a "Payment received" page instead of leaving you on the receipt.</p>
+<li>The reminder that your access is ending now closes by itself once you've</li>
+<p>  bought Pro, instead of staying open.</p>
+</ul>
+<p>## 2.5.0</p>
 <h3>Murmurly Pro is on sale</h3>
 <p>When your free months or referral days are running out, you can buy Pro from inside Murmurly: ₹199 for a month or ₹1,999 for a year. It's one payment with no auto-renewal, paid on Razorpay's secure page in your browser, and Murmurly switches over by itself a few seconds after you pay. A pass starts when your current access ends, so buying early never wastes days you already have.</p>
 <p>Invites now pay off too: when someone who joined on your code buys Pro for the first time, you both get more days.</p>
@@ -56,12 +64,12 @@
 <li>The update status can no longer get stuck on "Checking…".</li>
 </ul>
       ]]></description>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 01 Dec 2026 11:18:00 +0000</pubDate>
-      <enclosure url="https://github.com/prayas26/murmur-releases/releases/download/v2.5.0/Murmurly.dmg"
-                 length="10109749"
+      <pubDate>Tue, 01 Dec 2026 11:31:47 +0000</pubDate>
+      <enclosure url="https://github.com/prayas26/murmur-releases/releases/download/v2.5.1/Murmurly.dmg"
+                 length="10111978"
                  type="application/octet-stream" />
     </item>
   </channel>
